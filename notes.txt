@@ -55,3 +55,13 @@ map : /map
 ros2 run pre_robot_base_station robot_controller_getch
 
 ===
+
+
+
+
+
+
+
+
+Navigation
+ros2 launch nav2_bringup navigation_launch.py use_sim_time:=False map:=/home/yanot/my_map.yaml
